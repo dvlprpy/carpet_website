@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carpet</title>
+    <link href="./bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./bootstrap-icons.min.css">
+    <script src="./bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- navigation bar section (HEADER SECTION) -->
+    <header>
+        <span id="top"></span>
+        <nav class=" container-fluid navigation mt-3 mb-4">
+            <div class="section-nav-I">
+                <span class="h3 d5 fw-bolder text-secondary text-uppercase font-monospace me-3">Carpet Shop</span>
+                <form>
+                    <div class="input-group flex-nowrap">
+                        <span class="input-group-text" id="addon-wrapping">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" class="form-control" placeholder="product name..." aria-label="Username"
+                            aria-describedby="addon-wrapping">
+                    </div>
+                </form>
+            </div>
+            <div class="section-nav-II">
+                <div class="cart btn btn-outline-secondary">
+                    <span class="">
+                        <i class="bi bi-basket"></i>
+                    </span>
+                </div>
+                <div class="account btn btn-outline-secondary ms-3 me-3">
+                    <span class="">
+                        <i class="bi bi-person-circle"></i>
+                    </span>
+                </div>
+            </div>
+        </nav>
+
+        <ul class="nav">
+            <div class="dropdown">
+                <button class="btn text-secondary dropdown-toggle link-secondary" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-list"></i>
+                    Dropdown button
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item link-secondary" href="#">Classic Carpet</a></li>
+                    <li><a class="dropdown-item link-secondary" href="#">Modern Carpet</a></li>
+                    <li><a class="dropdown-item link-secondary" href="#">Machine Carpet</a></li>
+                    <li><a class="dropdown-item link-secondary" href="#">Hand Made Carpet</a></li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item link-secondary" href="#">Birjand Hand Made Carpet</a></li>
+                </ul>
+            </div>
+            <li class="nav-item"><a href="" class="nav-link text-secondary link-secondary">Discount</a></li>
+            <li class="nav-item"><a href="" class="nav-link text-secondary link-secondary">Gift Card</a></li>
+            <li class="nav-item"><a href="" class="nav-link text-secondary link-secondary">Become seller</a></li>
+            <li class="nav-item"><a href="" class="nav-link text-secondary link-secondary">About Us</a></li>
+            <li class="nav-item m-auto me-5 mb-3">
+                <button type="button" class="btn btn-outline-dark">
+                    <i class="bi bi-geo-alt"></i>
+                    Choose your location
+                </button>
+            </li>
+        </ul>
+    </header>
+
+
+
+
+    <!-- MAIN SECTION OF WEBSITE -->
+    <main>
+        <a href="#top" class="position-fixed bottom-0 end-0">
+            <i class="bi bi-arrow-up"></i>
+        </a>
+        <!-- our sellers -->
+        <div class="ms-4 me-4 mb-5 list-inline-arrow-container">
+            <h1 class="d-block text-center fw-bolder mb-4">Our Sellers</h1>
+
+            <!-- right Arrow Btn -->
+            <button type="button" class="right-arrow-btn btn btn-secondary" onclick="leftArrowBtn()">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="list-inline offers d-flex vortex">
+
+                <!-- 1 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 2 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 3 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 4 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 5 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 6 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 7 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 8 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 9 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 10 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 11 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 12 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 13 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 14 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+
+                <!-- 15 -->
+                <li class="list-inline-item"><img src="./pictures/Person/person.svg" alt="" class="rounded me-3"><small
+                        class="text-center">Lorem ipsum dolor sit amet.</small></li>
+            </div>
+
+            <!-- left Arrow Button -->
+            <button type="button" class="left-arrow-btn btn btn-secondary" onclick="rightArrowBtn()">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+        </div>
+
+
+        <!-- Slider -->
+        <div class="carousel slide carousel-light" id="slideExample" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#slideExample" data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#slideExample" data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#slideExample" data-bs-slide-to="2"></button>
+
+                <button type="button" data-bs-target="#slideExample" data-bs-slide-to="3"></button>
+
+                <button type="button" data-bs-target="#slideExample" data-bs-slide-to="4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="10000">
+                    <img src="./pictures/carpet.jpg" class="d-block w-100" style="height: 600px;" alt="">
+                    <div class="carousel-caption">
+                        <h5>First Slide Label</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae, ducimus.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="20000">
+                    <img src="./pictures/classic carpet.jpg" class="d-block w-100" style="height: 600px;" alt="">
+                    <div class="carousel-caption">
+                        <h5>Second Slide Label</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo laboriosam amet architecto
+                            nihil sit id excepturi porro, perspiciatis minima autem!</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="30000">
+                    <img src="./pictures/hand made carpet.webp" class="d-block w-100" style="height: 600px;" alt="">
+                    <div class="carousel-caption">
+                        <h5>Third Slide Label</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis ipsa aperiam non illo enim
+                            rerum tenetur corporis at repellat, culpa sint recusandae nostrum tempora fugiat eaque
+                            provident obcaecati optio quam!</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="40000">
+                    <img src="./pictures/kashan-carpet.jpg" class="d-block w-100" style="height: 600px;" alt="">
+                    <div class="carousel-caption">
+                        <h5>Fourth Slide Label</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium, quo perspiciatis nihil
+                            repellendus iusto quia quis? Nesciunt iusto laudantium porro in culpa vitae vel eos, sit
+                            alias saepe quidem dolorum ut aliquid soluta maxime maiores. Nostrum non delectus iusto
+                            aliquid.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="50000">
+                    <img src="./pictures/machine carpet.jpg" class="d-block w-100" style="height: 600px;" alt="">
+                    <div class="carousel-caption text-white">
+                        <h5>Fifth Slide Label</h5>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam iusto eum qui ducimus et,
+                            repudiandae at assumenda dolorem. Quos eos perspiciatis quo quisquam. Tempore quod
+                            laudantium atque consequatur natus praesentium tenetur quam nesciunt, sunt obcaecati
+                            dignissimos perferendis dolorum sed voluptatem sint eos placeat esse dolore enim beatae? At,
+                            animi iste!</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#slideExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#slideExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+        <!-- OFFERS -->
+        <div class="container-fluid mt-5 cover-container">
+
+            <button type="button" class="left btn btn-dark ms-3 me-3" onclick="rightScroll()">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <div class="list-inline offers bg-secondary-subtle bg-gradient cover">
+
+                <div class="d-flex flex-column p-5">
+                    <p class="fs-5 d-5 fw-bolder">Amazing Offers</p>
+                </div>
+
+                <!-- 1 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/1.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1800</b>
+                </li>
+
+                <!-- 2 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/2.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1700</b>
+                </li>
+
+                <!-- 3 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/3.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1600</b>
+                </li>
+
+                <!-- 4 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/4.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1500</b>
+                </li>
+
+                <!-- 5 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/5.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1400</b>
+                </li>
+
+                <!-- 6 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/6.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1300</b>
+                </li>
+
+                <!-- 7 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/7.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1200</b>
+                </li>
+
+                <!-- 8 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/8.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1100</b>
+                </li>
+
+                <!-- 9 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/9.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$1000</b>
+                </li>
+
+                <!-- 10-->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/10.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$900</b>
+                </li>
+
+                <!-- 11 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/11.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$800</b>
+                </li>
+
+                <!-- 12 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/12.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$700</b>
+                </li>
+
+                <!-- 13 -->
+                <li class="list-inline-item bg-white mt-2 mb-2">
+                    <img src="./pictures/Offers/13.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$600</b>
+                </li>
+
+                <!-- 14 -->
+                <li class="list-inline-item bg-white mt-2 mb-2 me-2">
+                    <img src="./pictures/Offers/14.webp" style="width: 12rem;" alt="" class="offer-item">
+                    <b class="fw-bolder h6 d-block text-center">$4500</b>
+                </li>
+
+            </div>
+            <button type="button" class="right btn btn-dark ms-3 me-3" onclick="leftScroll()">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </div>
+
+
+
+
+
+        <!-- Products -->
+        <div class="col-12">
+            <p class="text-uppercase text-center mt-5 fw-bolder fs-6">our products</p>
+            <div class="container d-flex flex-wrap justify-content-between align-content-around">
+                <!-- 1 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش تیگران.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">tigran carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$400</b><br><br>
+                        <span date-card-identity="1"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش دستبافت مدل محرمات.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">hand made carpet type II</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$850</b><br><br>
+                        <span date-card-identity="2"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش دستبافت.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">hand made carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$650</b><br><br>
+                        <span date-card-identity="3"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش دنیای فرش.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">donya carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$200</b><br><br>
+                        <span date-card-identity="4"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش رادین.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">radin carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$950</b><br><br>
+                        <span date-card-identity="5"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ستاره طلایی.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">golden star carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$1100</b><br><br>
+                        <span date-card-identity="6"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش لچک.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">lechac carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$650</b><br><br>
+                        <span date-card-identity="7"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 8 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی زانیس مدل مدرن.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">new classic carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$350</b><br><br>
+                        <span date-card-identity="8"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 9 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی ساوین.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">classic carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$900</b><br><br>
+                        <span date-card-identity="9"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 10 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی طرح پلاتینیوم.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">machine carpet type V</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$1000</b><br><br>
+                        <span date-card-identity="10"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 11 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی مارکت تریتا.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">machine carpet type IV</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$700</b><br><br>
+                        <span date-card-identity="11"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 12 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی مدل زانیس.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">machine carpet type III</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$490</b><br><br>
+                        <span date-card-identity="12"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 13 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی مدما.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">machine carpet type II</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$600</b><br><br>
+                        <span date-card-identity="13"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 14 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/فرش ماشینی.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">machine carpet</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$500</b><br><br>
+                        <span date-card-identity="14"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+                <!-- 15 -->
+                <div class="card mb-5" style="width: 13rem;">
+                    <img src="./pictures/Carpets/گلیم.webp" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <div class="card-title fw-bolder text-center">gelim</div>
+                        <div class="card-text mb-2">
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat fuga repellendus sequi
+                            veritatis aut quidem delectus provident alias? Sequi, animi?
+                        </div>
+                        <b class="mt-3">$480</b><br><br>
+                        <span date-card-identity="15"></span>
+                        <button type="button" class="btn btn-outline-secondary">Add to Card</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+    <!-- FOOTER SECTION OF WEBSITE -->
+    <footer>
+        <p class="text-center">Designed by <small class="text-danger fw-bolder">dvlprpy</small></p>
+        <ul class="list-inline d-flex justify-content-center">
+            <h4 class="d-inline-block me-2">Follow Us: </h4>
+            <li class="list-inline-item">
+                <i class="bi bi-telegram fs-4"></i>
+            </li>
+            <li class="list-inline-item">
+                <i class="bi bi-whatsapp fs-4"></i>
+            </li>
+            <li class="list-inline-item">
+                <i class="bi bi-instagram fs-4"></i>
+            </li>
+            <li class="list-inline-item">
+                <i class="bi bi-github fs-4" title="@dvlprpy"></i>
+            </li>
+        </ul>
+    </footer>
+
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
